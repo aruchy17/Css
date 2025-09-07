@@ -1,0 +1,19 @@
+#cabecera {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-decoration:underline ;
+    color: coral;
+    font-size: 30;
+}
+
+#cuerpo {
+    color:chocolate;
+    font-size: 25;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#pie {
+    color: brown;
+    font-size: 20;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: overline;
+}
